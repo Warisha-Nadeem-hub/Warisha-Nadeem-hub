@@ -1,6 +1,5 @@
 ## Hi, there 👋 I'm Warisha Nadeem
 
-# Hi, there 👋 I'm Warisha Nadeem
 
 🎓 BS Software Engineering Graduate  
 💻 Flutter Developer | UI/UX Designer | AI & ML Developer  
