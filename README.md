@@ -1,9 +1,8 @@
 ## Hi, there 👋 I'm Warisha Nadeem
 
-
-🎓 BS Software Engineering Graduate  
-💻 Flutter Developer | UI/UX Designer | AI & ML Developer  
-📍 Pakistan
+- 🎓 BS Software Engineering Graduate
+- 💻 Flutter Developer | UI/UX Designer | AI/ML Developer
+- 📍 Pakistan
 ---
 
 ## 🚀 About Me
