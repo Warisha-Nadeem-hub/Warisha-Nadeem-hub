@@ -1,17 +1,19 @@
 ## Hi, there 👋 I'm Warisha Nadeem
 
-🎓 BS Software Engineering Student  
-💻 Flutter Developer | UI/UX Designer | AI Enthusiast  
-📍 Pakistan  
+# Hi, there 👋 I'm Warisha Nadeem
 
+🎓 BS Software Engineering Graduate  
+💻 Flutter Developer | UI/UX Designer | AI & ML Developer  
+📍 Pakistan
 ---
 
 ## 🚀 About Me
-- 🔭 Working on **AI-based Workout App (FYP with Posture Detection)**
-- 📱 Building mobile apps using **Flutter & Firebase**
-- 🎨 Passionate about **UI/UX Design (Figma + Frontend Development)**
-- 🤖 Exploring **Machine Learning & Data Science**
-- 🌱 Continuously improving my development & design skills  
+
+- ✅ Completed my Final Year Project: AI-based Workout App with Posture Detection
+- 📱 Passionate about building cross-platform mobile applications with Flutter
+- 🎨 Interested in UI/UX Design and creating intuitive user experiences
+- 🤖 Exploring AI & Machine Learning to build intelligent applications
+- 🌱 Continuously learning and building real-world projects
 ---
 ## 💻 Tech Stack:
 
@@ -23,18 +25,14 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=Bootstrap&logoColor=white)
 
 ![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=Firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-%233FCF8E.svg?style=for-the-badge&logo=Supabase&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge&logo=MySQL&logoColor=white)
 
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=Figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=Python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=Java&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=C&logoColor=white)
 ---
 
 
