@@ -20,21 +20,36 @@ Currently, I'm focusing on Flutter development while learning and building pract
 
 ## 🧰 Tech Stack
 
-### Mobile Development
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="47%" valign="top">
+        <h3>📱 Mobile Development</h3>
+        <img src="https://skillicons.dev/icons?i=flutter,dart" height="48" />
+      </td>
+      <td width="6%"></td>
+      <td width="47%" valign="top">
+        <h3>🤖 AI & Automation</h3>
+        <img src="https://skillicons.dev/icons?i=python" height="48" />
+        &nbsp;&nbsp;
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="48" />
+      </td>
+    </tr>
+    <tr>
+      <td width="47%" valign="top">
+        <h3>🗄️ Backend & Databases</h3>
+        <img src="https://skillicons.dev/icons?i=firebase,supabase,mysql" height="48" />
+      </td>
+      <td width="6%"></td>
+      <td width="47%" valign="top">
+        <h3>🛠️ Development Tools</h3>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="48" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-![Flutter and Dart](https://skillicons.dev/icons?i=flutter,dart)
 
-### AI & Automation
-
-![Python](https://skillicons.dev/icons?i=python) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-
-### Backend & Databases
-
-![Firebase, Supabase and SQL](https://skillicons.dev/icons?i=firebase,supabase,mysql)
-
-### Tools
-
-![Git, GitHub, VS Code and Postman](https://skillicons.dev/icons?i=git,github,vscode,postman)
 
 ---
 
