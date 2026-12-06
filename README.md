@@ -23,12 +23,12 @@ Currently, I'm focusing on Flutter development while learning and building pract
 <div>
   <table width="100%">
     <tr>
-      <td width="47%" valign="top">
+      <td width="50%" valign="top">
         <h3>📱 Mobile Development</h3>
         <img src="https://skillicons.dev/icons?i=flutter,dart" height="48" />
       </td>
       <td width="6%"></td>
-      <td width="47%" valign="top">
+      <td width="50%" valign="top">
         <h3>🤖 AI & Automation</h3>
         <img src="https://skillicons.dev/icons?i=python" height="48" />
         &nbsp;&nbsp;
@@ -36,12 +36,12 @@ Currently, I'm focusing on Flutter development while learning and building pract
       </td>
     </tr>
     <tr>
-      <td width="47%" valign="top">
+      <td width="50%" valign="top">
         <h3>🗄️ Backend & Databases</h3>
         <img src="https://skillicons.dev/icons?i=firebase,supabase,mysql" height="48" />
       </td>
       <td width="6%"></td>
-      <td width="47%" valign="top">
+      <td width="50%" valign="top">
         <h3>🛠️ Development Tools</h3>
         <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="48" />
       </td>
