@@ -20,7 +20,7 @@ Currently, I'm focusing on Flutter development while learning and building pract
 
 ## 🧰 Tech Stack
 
-<div align="center">
+<div>
   <table width="100%">
     <tr>
       <td width="47%" valign="top">
@@ -48,6 +48,10 @@ Currently, I'm focusing on Flutter development while learning and building pract
     </tr>
   </table>
 </div>
+
+
+      
+
 
 
 
